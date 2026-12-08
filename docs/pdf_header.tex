@@ -1,0 +1,10 @@
+\usepackage{newunicodechar}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+% Keep figures where they appear in the text (floating figures next to longtables overflow the page)
+\usepackage{float}
+\floatplacement{figure}{H}
+% Name each Helvetica Neue style explicitly: macOS ships it as one .ttc and fontspec
+% can otherwise pick Bold Italic for bold.
+\setmainfont{Helvetica Neue}[BoldFont={Helvetica Neue Bold}, ItalicFont={Helvetica Neue Italic}, BoldItalicFont={Helvetica Neue Bold Italic}]
