@@ -1,0 +1,17 @@
+pandas==2.3.3
+pyarrow==26.0.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+matplotlib==3.11.2
+tabulate==0.10.0
+mlflow==3.18.0
+feast==0.69.0
+# only for the Feast web UI (feast ui): plain `pip install feast` leaves these out
+grpcio==1.86.0
+grpcio-health-checking==1.86.0
+grpcio-reflection==1.86.0
+codecarbon==3.3.3
+FLAML==2.8.0
+# 3.48+ requires an H2O enterprise license; 3.46.0.12 is the last open-source release
+h2o==3.46.0.12
